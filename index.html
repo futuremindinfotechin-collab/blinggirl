@@ -1,0 +1,496 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Bling Girl | Jewellery That Speaks</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Announcement Bar -->
+<div class="announcement-bar">
+    <p>✨ A LITTLE EXTRA BLING, A LOT MORE YOU ✨</p>
+</div>
+
+<!-- Header -->
+<header class="main-header" id="mainHeader">
+    <div class="container-fluid px-lg-5">
+        <div class="header-inner">
+
+            <button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <a href="#" class="brand-logo">
+                THE BLING GIRL<span>.</span>
+                <small>BY AVRIL</small>
+            </a>
+
+            <nav class="desktop-nav" id="desktopNav">
+                <a href="#home">Home</a>
+                <a href="#categories">Collections</a>
+                <a href="#products">Shop All</a>
+                <a href="#about">Our Story</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="searchToggle" aria-label="Search">
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <button class="icon-btn wishlist-header" id="wishlistHeader" aria-label="Wishlist">
+                    <i class="bi bi-heart"></i>
+                    <span id="wishlistCount">0</span>
+                </button>
+
+                <button class="icon-btn cart-header" id="cartToggle" aria-label="Cart">
+                    <i class="bi bi-bag"></i>
+                    <span id="cartCount">0</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+</header>
+
+<!-- Search Panel -->
+<div class="search-panel" id="searchPanel">
+    <div class="container">
+        <div class="search-box">
+            <i class="bi bi-search"></i>
+            <input type="text" id="searchInput" placeholder="Search your favourite bling...">
+            <button id="closeSearch" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+        </div>
+    </div>
+</div>
+
+<!-- Mobile Navigation -->
+<div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">
+        <i class="bi bi-x-lg"></i>
+    </button>
+    <a href="#home">Home</a>
+    <a href="#categories">Collections</a>
+    <a href="#products">Shop All</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+
+    <div class="hero-glow glow-one"></div>
+    <div class="hero-glow glow-two"></div>
+
+    <div class="container-fluid px-lg-5">
+        <div class="row align-items-center hero-row">
+
+            <div class="col-lg-6 hero-content">
+
+                <div class="hero-label reveal">
+                    <span></span>
+                    THE ART OF EVERYDAY GLAM
+                </div>
+
+                <h1 class="hero-title reveal">
+                    Make them<br>
+                    look <em>twice.</em>
+                </h1>
+
+                <p class="hero-description reveal">
+                    Not just accessories. Little pieces of magic
+                    that make every version of you shine brighter.
+                </p>
+
+                <div class="hero-buttons reveal">
+                    <a href="#products" class="btn-primary-custom magnetic-btn">
+                        EXPLORE COLLECTION <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a href="#about" class="text-link">
+                        Discover our story <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="hero-bottom-info reveal">
+                    <div>
+                        <strong>01</strong>
+                        <span>Made to shine</span>
+                    </div>
+                    <div>
+                        <strong>02</strong>
+                        <span>Made for you</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 hero-visual">
+
+                <div class="hero-image-wrap reveal">
+                    <div class="hero-image-bg"></div>
+
+                    <img
+                        src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1100"
+                        alt="Elegant jewellery collection"
+                        class="hero-image"
+                    >
+
+                    <div class="hero-image-overlay"></div>
+
+                    <div class="hero-floating-card floating-card-one">
+                        <span>NEW DROP</span>
+                        <strong>Everyday<br>Elegance</strong>
+                    </div>
+
+                    <div class="hero-floating-card floating-card-two">
+                        <i class="bi bi-stars"></i>
+                        <span>YOUR DAILY DOSE OF BLING</span>
+                    </div>
+
+                    <div class="round-stamp">
+                        <svg viewBox="0 0 120 120">
+                            <defs>
+                                <path id="circlePath"
+                                d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/>
+                            </defs>
+                            <text>
+                                <textPath href="#circlePath">
+                                    THE BLING GIRL • THE BLING GIRL •
+                                </textPath>
+                            </text>
+                        </svg>
+                        <i class="bi bi-stars"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-side-text">SHINE DIFFERENTLY — EVERY SINGLE DAY</div>
+</section>
+
+<!-- Marquee -->
+<section class="marquee-section">
+    <div class="marquee-track">
+        <span>BE BOLD</span><i class="bi bi-stars"></i>
+        <span>BE BEAUTIFUL</span><i class="bi bi-stars"></i>
+        <span>BE BLING</span><i class="bi bi-stars"></i>
+        <span>BE YOURSELF</span><i class="bi bi-stars"></i>
+        <span>BE BOLD</span><i class="bi bi-stars"></i>
+        <span>BE BEAUTIFUL</span><i class="bi bi-stars"></i>
+        <span>BE BLING</span><i class="bi bi-stars"></i>
+    </div>
+</section>
+
+<!-- Categories -->
+<section class="categories-section section-padding" id="categories">
+    <div class="container">
+
+        <div class="section-heading text-center reveal">
+            <span class="eyebrow">FIND YOUR KIND OF BLING</span>
+            <h2>Curated for <em>your mood.</em></h2>
+            <p>Because every mood deserves a little sparkle.</p>
+        </div>
+
+        <div class="row g-4 category-grid">
+
+            <div class="col-6 col-lg-3">
+                <a href="#products" class="category-card" data-category="earrings">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700" alt="Earrings">
+                        <span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                    </div>
+                    <h3>Earrings</h3>
+                    <span>EXPLORE COLLECTION</span>
+                </a>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <a href="#products" class="category-card" data-category="necklaces">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700" alt="Necklaces">
+                        <span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                    </div>
+                    <h3>Necklaces</h3>
+                    <span>EXPLORE COLLECTION</span>
+                </a>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <a href="#products" class="category-card" data-category="bracelets">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700" alt="Bracelets">
+                        <span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                    </div>
+                    <h3>Bracelets</h3>
+                    <span>EXPLORE COLLECTION</span>
+                </a>
+            </div>
+
+            <div class="col-6 col-lg-3">
+                <a href="#products" class="category-card" data-category="rings">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700" alt="Rings">
+                        <span class="category-arrow"><i class="bi bi-arrow-up-right"></i></span>
+                    </div>
+                    <h3>Rings</h3>
+                    <span>EXPLORE COLLECTION</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Products -->
+<section class="products-section section-padding" id="products">
+    <div class="container">
+
+        <div class="products-heading reveal">
+            <div>
+                <span class="eyebrow">THE GOOD STUFF</span>
+                <h2>Pieces you'll <em>obsess over.</em></h2>
+            </div>
+
+            <a href="#products" class="text-link">View all products <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="product-toolbar">
+            <div class="filter-buttons" id="filterButtons">
+                <button class="filter-btn active" data-filter="all">All Pieces</button>
+                <button class="filter-btn" data-filter="earrings">Earrings</button>
+                <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+                <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+                <button class="filter-btn" data-filter="rings">Rings</button>
+            </div>
+
+            <span class="product-result-count" id="productResultCount"></span>
+        </div>
+
+        <div class="row g-4" id="productGrid"></div>
+
+    </div>
+</section>
+
+<!-- Brand Story -->
+<section class="story-section section-padding" id="about">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <div class="story-image-wrap reveal">
+                    <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1000" alt="Jewellery styling">
+                    <div class="story-image-tag">A LITTLE BLING GOES A LONG WAY.</div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 story-content reveal">
+                <span class="eyebrow">MORE THAN JUST ACCESSORIES</span>
+                <h2>It's not about<br>the jewellery.<br>It's about <em>you.</em></h2>
+
+                <p>
+                    The Bling Girl is for the girl who loves to express herself,
+                    celebrate her individuality and make every little moment
+                    feel special.
+                </p>
+
+                <p>
+                    From everyday favourites to statement-making pieces,
+                    find the little details that make your style unmistakably yours.
+                </p>
+
+                <a href="#products" class="btn-primary-custom">
+                    FIND YOUR BLING <i class="bi bi-arrow-up-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Promo Banner -->
+<section class="promo-section">
+    <div class="container">
+        <div class="promo-content reveal">
+            <span>YOUR STYLE. YOUR RULES.</span>
+            <h2>Life is too short<br>for <em>ordinary.</em></h2>
+            <a href="#products" class="btn-light-custom">SHOP THE COLLECTION <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits -->
+<section class="benefits-section">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-6 col-lg-3 benefit-item">
+                <i class="bi bi-box-seam"></i>
+                <h4>Carefully Packed</h4>
+                <p>Every order packed with love.</p>
+            </div>
+
+            <div class="col-6 col-lg-3 benefit-item">
+                <i class="bi bi-gem"></i>
+                <h4>Curated Styles</h4>
+                <p>Pieces to match your vibe.</p>
+            </div>
+
+            <div class="col-6 col-lg-3 benefit-item">
+                <i class="bi bi-heart"></i>
+                <h4>Made for You</h4>
+                <p>Express your unique style.</p>
+            </div>
+
+            <div class="col-6 col-lg-3 benefit-item">
+                <i class="bi bi-chat-heart"></i>
+                <h4>We're Here</h4>
+                <p>We're happy to help you.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter-section" id="contact">
+    <div class="container">
+        <div class="newsletter-inner reveal">
+            <span class="eyebrow">A LITTLE LOVE IN YOUR INBOX</span>
+            <h2>Stay in the <em>sparkle loop.</em></h2>
+            <p>Get first access to new drops, special offers and all things bling.</p>
+
+            <form id="newsletterForm" class="newsletter-form">
+                <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+                <button type="submit">COUNT ME IN <i class="bi bi-arrow-right"></i></button>
+            </form>
+
+            <small id="newsletterMessage"></small>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="main-footer">
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-4">
+                <a href="#" class="footer-logo">THE BLING GIRL<span>.</span></a>
+                <p class="footer-description">
+                    A little sparkle, a little attitude and a whole lot of you.
+                    Discover accessories that make every moment shine.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/theblinggirl_avril/" target="_blank" rel="noopener">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h5>EXPLORE</h5>
+                <a href="#home">Home</a>
+                <a href="#categories">Collections</a>
+                <a href="#products">Shop All</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h5>HELP</h5>
+                <a href="#contact">Contact Us</a>
+                <a href="#contact">Shipping Policy</a>
+                <a href="#contact">Returns</a>
+                <a href="#contact">FAQs</a>
+            </div>
+
+            <div class="col-lg-4">
+                <h5>LET'S CONNECT</h5>
+                <p>Have a question? We'd love to hear from you.</p>
+                <a href="https://www.instagram.com/theblinggirl_avril/" target="_blank" rel="noopener">
+                    <i class="bi bi-instagram"></i> @theblinggirl_avril
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 The Bling Girl. All rights reserved.</p>
+            <p>MADE TO SHINE <i class="bi bi-stars"></i></p>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Cart Overlay -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- Cart Drawer -->
+<aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+        <h3>Your Bag <span id="drawerCartCount">(0)</span></h3>
+        <button id="cartClose" aria-label="Close cart"><i class="bi bi-x-lg"></i></button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Subtotal</span>
+            <strong id="cartTotal">₹0</strong>
+        </div>
+        <p>Shipping and taxes calculated at checkout.</p>
+        <button class="checkout-btn" id="checkoutBtn">PROCEED TO CHECKOUT <i class="bi bi-arrow-right"></i></button>
+    </div>
+</aside>
+
+<!-- Quick View Modal -->
+<div class="modal fade" id="quickViewModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content quick-modal-content">
+            <div class="modal-body" id="quickViewContent"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Toast -->
+<div class="custom-toast" id="customToast"></div>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="mobile-bottom-nav">
+    <a href="#home"><i class="bi bi-house"></i><span>Home</span></a>
+    <a href="#categories"><i class="bi bi-grid"></i><span>Explore</span></a>
+    <button id="mobileSearch"><i class="bi bi-search"></i><span>Search</span></button>
+    <button id="mobileCart"><i class="bi bi-bag"></i><span>Bag</span></button>
+</nav>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
